@@ -1,0 +1,6 @@
+{
+  "name": "Northgate Classroom",
+  "description": "A minimal classroom schedule to browse upcoming courses, view course details, fill an application form, and send the formatted message via WhatsApp or WeChat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

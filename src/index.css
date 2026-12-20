@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans TC", "Noto Sans SC", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans TC", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+
+  /* 60% Neutral Canvas (echoing logo white & wireframe cube gray) */
+  --color-canvas: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-subtle: #eff1f5;
+  --color-line: #e2e6ec;
+  --color-line-strong: #c8cfd9;
+
+  /* 30% Structural Ink */
+  --color-ink: #14181f;
+  --color-ink-secondary: #4a5565;
+  --color-ink-muted: #667085;
+
+  /* 10% Brand Accent — Signature Crimson from the 李Sir logo */
+  --color-accent: #b42318;
+  --color-accent-hover: #912018;
+  --color-accent-soft: #fef3f2;
+  --color-accent-line: #f4c7c3;
+
+  /* Distinct Subject Accents (always paired with explicit text labels) */
+  --color-math-bg: #eef4ff;
+  --color-math-hover: #e0eaff;
+  --color-math-ink: #1d4ed8;
+  --color-math-line: #c7d7fe;
+
+  --color-m2-bg: #fef3f2;
+  --color-m2-hover: #fee4e2;
+  --color-m2-ink: #b42318;
+  --color-m2-line: #fecdca;
+
+  --color-phys-bg: #eef9f8;
+  --color-phys-hover: #ddf3f1;
+  --color-phys-ink: #0f6866;
+  --color-phys-line: #b7e4df;
+
+  /* Messaging Channels (AA contrast with white text) */
+  --color-whatsapp: #0f766e;
+  --color-whatsapp-hover: #0b5d56;
+  --color-wechat: #057a40;
+  --color-wechat-hover: #046233;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    background-image:
+      linear-gradient(to right, rgba(20, 24, 31, 0.028) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(20, 24, 31, 0.028) 1px, transparent 1px);
+    background-size: 40px 40px;
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
